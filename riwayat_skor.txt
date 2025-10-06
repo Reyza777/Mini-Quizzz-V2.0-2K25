@@ -1,0 +1,18 @@
+Jamil,300,Ppkn_sulit,274.74
+reyza,100,Ppkn_sulit,76.49
+jack,140,Matematika_sulit,111.76
+niel,60,Ppkn_sulit,75.75
+Harimau Sumatera,80,Matematika_sulit,52.85
+Ma Girl,100,Ipa_sulit,129.29
+PSG vs Chelsea,240,Ipa_sulit,109.39
+Gregorivo Hizkia Brighita Totopandey,200,Ipa_sulit,220.93
+reyza,120,Ppkn_sulit,67.69
+Ma Girl,200,Matematika_sulit,151.34
+Central Cee,60,Matematika_sulit,103.55
+Cwk RedFlag,180,Ppkn_sulit,163.39
+Paduka Raja,260,Ppkn_sulit,98.2
+Paduka Raja,240,Ppkn_sulit,146.98
+farid,140,Ppkn_sulit,101.32
+clara,100,Matematika_sulit,119.94
+Pendekar Perang,180,Matematika_sulit,171.96
+Ratu Tidur,100,Matematika_sulit,66.11
